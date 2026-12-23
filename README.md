@@ -2,7 +2,7 @@
 
 Simulated help desk tickets that I worked through in a personal lab. Each case records what the user reported, what I checked, what fixed it, and how I confirmed the fix from the user's account.
 
-The users and tickets are fictional. This is guided practice, not employment experience.
+The users and tickets are fictional. ChatGPT wrote the scenarios and gave me hints and corrections while I worked out the answers. I did the setup and testing in my own Windows 11 virtual machine. This is guided practice, not employment experience.
 
 | Case | Problem | Skills | Status |
 | --- | --- | --- | --- |
